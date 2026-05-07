@@ -1,0 +1,185 @@
+{
+  "metadata": {
+    "projectType": "da"
+  },
+  "templates": [
+    {
+      "name": "homepage",
+      "urls": [
+        "https://wknd-trendsetters.site/"
+      ],
+      "description": "Main homepage with hero, featured content blocks, blog grid, gallery, and CTA",
+      "blocks": [
+        {
+          "name": "hero-editorial",
+          "instances": [
+            "header.section.secondary-section"
+          ]
+        },
+        {
+          "name": "columns-feature",
+          "instances": [
+            "main > section.section:nth-of-type(1) > .container > .grid-layout.tablet-1-column.grid-gap-lg"
+          ]
+        },
+        {
+          "name": "cards-gallery",
+          "instances": [
+            "section.secondary-section .grid-layout.desktop-4-column.tablet-2-column-1 .utility-aspect-1x1"
+          ]
+        },
+        {
+          "name": "tabs-testimonial",
+          "instances": [
+            ".tabs-wrapper"
+          ]
+        },
+        {
+          "name": "cards-article",
+          "instances": [
+            ".article-card"
+          ]
+        },
+        {
+          "name": "accordion-faq",
+          "instances": [
+            ".faq-list"
+          ]
+        },
+        {
+          "name": "hero-banner",
+          "instances": [
+            "section.section.inverse-section"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "name": "Hero Section",
+          "selector": "header.section.secondary-section",
+          "style": "secondary",
+          "blocks": [
+            "hero-editorial"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-2",
+          "name": "Featured Article",
+          "selector": "main > section.section:nth-of-type(1)",
+          "style": null,
+          "blocks": [
+            "columns-feature"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-3",
+          "name": "Photo Gallery",
+          "selector": "main > section.section.secondary-section:nth-of-type(1)",
+          "style": "secondary",
+          "blocks": [
+            "cards-gallery"
+          ],
+          "defaultContent": [
+            ".utility-text-align-center .h2-heading",
+            ".utility-text-align-center .paragraph-lg"
+          ]
+        },
+        {
+          "id": "section-4",
+          "name": "Testimonials",
+          "selector": "main > section.section:nth-of-type(3)",
+          "style": null,
+          "blocks": [
+            "tabs-testimonial"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-5",
+          "name": "Latest Articles",
+          "selector": "main > section.section.secondary-section:nth-of-type(2)",
+          "style": "secondary",
+          "blocks": [
+            "cards-article"
+          ],
+          "defaultContent": [
+            ".utility-text-align-center .h2-heading",
+            ".utility-text-align-center .paragraph-lg"
+          ]
+        },
+        {
+          "id": "section-6",
+          "name": "FAQ",
+          "selector": "main > section.section:nth-of-type(5)",
+          "style": null,
+          "blocks": [
+            "accordion-faq"
+          ],
+          "defaultContent": [
+            ".grid-layout.tablet-1-column.grid-gap-xxl > div:first-child .h2-heading",
+            ".grid-layout.tablet-1-column.grid-gap-xxl > div:first-child .subheading"
+          ]
+        },
+        {
+          "id": "section-7",
+          "name": "CTA Banner",
+          "selector": "section.section.inverse-section",
+          "style": null,
+          "blocks": [
+            "hero-banner"
+          ],
+          "defaultContent": []
+        }
+      ]
+    },
+    {
+      "name": "landing-page",
+      "urls": [
+        "https://wknd-trendsetters.site/fashion-trends-young-adults",
+        "https://wknd-trendsetters.site/fashion-trends-young-adults-casual-sport",
+        "https://wknd-trendsetters.site/fashion-trends-of-the-season",
+        "https://wknd-trendsetters.site/fashion-insights"
+      ],
+      "description": "Content-rich landing pages with hero, featured style blocks, blog previews, and gallery sections",
+      "blocks": []
+    },
+    {
+      "name": "blog-listing",
+      "urls": [
+        "https://wknd-trendsetters.site/blog"
+      ],
+      "description": "Blog index page with article listings and category navigation",
+      "blocks": []
+    },
+    {
+      "name": "blog-article",
+      "urls": [
+        "https://wknd-trendsetters.site/blog/latest-trends-young-casual-fashion",
+        "https://wknd-trendsetters.site/blog/fashion-trends-young-culture",
+        "https://wknd-trendsetters.site/blog/fashion-trends-young-style",
+        "https://wknd-trendsetters.site/blog/fashion-blog-post"
+      ],
+      "description": "Individual blog post with hero image, article body content, and author attribution",
+      "blocks": []
+    },
+    {
+      "name": "case-studies",
+      "urls": [
+        "https://wknd-trendsetters.site/case-studies"
+      ],
+      "description": "Case studies page with visual gallery and persona testimonials",
+      "blocks": []
+    },
+    {
+      "name": "faq",
+      "urls": [
+        "https://wknd-trendsetters.site/faq"
+      ],
+      "description": "FAQ page with questions and answers, contact info, and community CTA",
+      "blocks": []
+    }
+  ]
+}
