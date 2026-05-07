@@ -1,0 +1,39 @@
+{
+  "variantName": "hero-editorial",
+  "baseBlock": "hero",
+  "version": "1.0.0",
+  "created": "2026-05-07T19:13:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://wknd-trendsetters.site/",
+    "originPage": "homepage",
+    "blockPosition": "top"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "editorial-hero",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "heading + subheading + 2 CTAs + image grid",
+    "buttonCount": 2,
+    "imageCount": 3
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "homepage hero sections",
+      "editorial landing pages",
+      "content pages with prominent heading and multiple images"
+    ],
+    "notSuitableFor": [
+      "simple text-only heroes",
+      "full-bleed background image heroes",
+      "product landing pages"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-05-07T19:13:00.000Z"
+  }
+}
